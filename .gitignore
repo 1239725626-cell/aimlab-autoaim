@@ -1,0 +1,36 @@
+# 训练数据 / 训练输出 / 日志（体积大，不入库）
+dataset/
+runs/
+labelview/
+*.log
+
+# 测试与诊断产生的临时图片
+*_result.jpg
+wechat_test*.jpg
+aimlab_shot.jpg
+color_*.jpg
+small_004.png
+crop_*.png
+check_*.png
+check_*.jpg
+*_view.jpg
+*_preview.jpg
+
+# 工作流/诊断脚本（不是项目代码）
+color_detect.py
+diagnose_labels.py
+analyze_labels.py
+analyze_balls.py
+verify_balls.py
+crop_check.py
+dark_check.py
+check_004_005_006.py
+adv_verify.py
+adv_confirm.py
+adv_investigate_012.py
+
+# 分析结果 JSON
+*.json
+
+# 原始 COCO 预训练模型（仓库只放自训 best.pt）
+yolov8n.pt
